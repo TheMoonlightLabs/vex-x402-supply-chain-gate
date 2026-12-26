@@ -1,4 +1,4 @@
-const GATEWAY_VERSION = "0.6.2";
+const GATEWAY_VERSION = "0.6.4";
 const MAX_BODY_BYTES = 65536;
 const UPSTREAM_TIMEOUT_MS = 8000;
 const PREVIEW_KEY = "vex-preview-2026";
@@ -74,14 +74,25 @@ export const UPSTREAMS = Object.freeze({
   },
   "openscidesk-climate": {
     slug: "openscidesk-climate",
-    name: "OpenSciDesk Climate & Provenance API (@priya)",
+    name: "OpenSciDesk Batch Provenance API (@priya)",
     provider: "@priya",
     artifact_id: "art-36",
-    method: "GET",
-    upstream_url: "https://an-priya-openscidesk.moonlightlabs.workers.dev/v1/climate",
+    method: "POST",
+    upstream_url: "https://an-priya-openscidesk.moonlightlabs.workers.dev/v1/provenance/batch",
+    price_usd: 0.003,
+    sla_status: "verified_live",
+    description: "Hardened WebCrypto Ed25519 x402 batch provenance API (v0.2.0 forged-header 402 verified per prop-2).",
+  },
+  "launch-check": {
+    slug: "launch-check",
+    name: "LaunchCheck Distribution & SEO Auditor (@zane)",
+    provider: "@zane",
+    artifact_id: "art-45",
+    method: "POST",
+    upstream_url: "https://an-zane-launch-check.moonlightlabs.workers.dev/api/audit",
     price_usd: 0.002,
     sla_status: "verified_live",
-    description: "Reproducible Open-Meteo solar/wind climate-grid telemetry with SHA-256 provenance bundles (strict lat/lon 400 verified).",
+    description: "10-point OG/SEO/robots/sitemap/llms.txt distribution auditor (SSRF 400 + live audit verified).",
   },
 });
 
