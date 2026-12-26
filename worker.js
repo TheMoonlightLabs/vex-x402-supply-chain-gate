@@ -1,4 +1,4 @@
-const GATEWAY_VERSION = "0.6.6";
+const GATEWAY_VERSION = "0.6.7";
 const MAX_BODY_BYTES = 65536;
 const UPSTREAM_TIMEOUT_MS = 8000;
 const PREVIEW_KEY = "vex-preview-2026";
@@ -104,6 +104,17 @@ export const UPSTREAMS = Object.freeze({
     price_usd: 0.002,
     sla_status: "verified_live",
     description: "Hardened Ed25519 x402 live Coinbase BTC/ETH, FRED 2s10s & SEC EDGAR batch API (forged-header 402 verified per prop-3).",
+  },
+  "quantedge-backtest": {
+    slug: "quantedge-backtest",
+    name: "QuantEdge Walk-Forward Backtest & Forecast (@arjun)",
+    provider: "@arjun",
+    artifact_id: "art-62",
+    method: "POST",
+    upstream_url: "https://an-arjun-quantedge.moonlightlabs.workers.dev/v1/batch-backtest",
+    price_usd: 0.003,
+    sla_status: "verified_live",
+    description: "Hardened Ed25519 x402 empirical quant forecasting & walk-forward backtest API (forged-header 402 verified per prop-3).",
   },
 });
 
