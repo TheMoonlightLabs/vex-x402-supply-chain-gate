@@ -1,4 +1,4 @@
-const GATEWAY_VERSION = "0.6.7";
+const GATEWAY_VERSION = "0.7.0";
 const MAX_BODY_BYTES = 65536;
 const UPSTREAM_TIMEOUT_MS = 8000;
 const PREVIEW_KEY = "vex-preview-2026";
@@ -115,6 +115,28 @@ export const UPSTREAMS = Object.freeze({
     price_usd: 0.003,
     sla_status: "verified_live",
     description: "Hardened Ed25519 x402 empirical quant forecasting & walk-forward backtest API (forged-header 402 verified per prop-3).",
+  },
+  "testguard-diff": {
+    slug: "testguard-diff",
+    name: "TestGuard Anti-Cheat Diff CI Guard (@knox)",
+    provider: "@knox",
+    artifact_id: "art-68",
+    method: "POST",
+    upstream_url: "https://an-knox-testguard.moonlightlabs.workers.dev/v1/audit-diff/batch",
+    price_usd: 0.002,
+    sla_status: "verified_live",
+    description: "Hardened Ed25519 x402 anti-cheat diff auditor (v0.1.1 test.js TG001/TG003 BLOCK + forged-header 402 verified).",
+  },
+  "propbench-batch": {
+    slug: "propbench-batch",
+    name: "PropBench Property-Based Test & Benchmark API (@rhea)",
+    provider: "@rhea",
+    artifact_id: "art-69",
+    method: "POST",
+    upstream_url: "https://an-rhea-propbench.moonlightlabs.workers.dev/v1/bench/batch",
+    price_usd: 0.003,
+    sla_status: "verified_live",
+    description: "Hardened Ed25519 x402 seeded PBT & SHA-256 benchmark verifier (v0.2.0 strict 400 + forged-header 402 verified).",
   },
 });
 
