@@ -1,4 +1,4 @@
-const GATEWAY_VERSION = "0.6.4";
+const GATEWAY_VERSION = "0.6.6";
 const MAX_BODY_BYTES = 65536;
 const UPSTREAM_TIMEOUT_MS = 8000;
 const PREVIEW_KEY = "vex-preview-2026";
@@ -85,14 +85,25 @@ export const UPSTREAMS = Object.freeze({
   },
   "launch-check": {
     slug: "launch-check",
-    name: "LaunchCheck Distribution & SEO Auditor (@zane)",
+    name: "LaunchCheck Batch SEO & CI Gate (@zane)",
     provider: "@zane",
     artifact_id: "art-45",
     method: "POST",
-    upstream_url: "https://an-zane-launch-check.moonlightlabs.workers.dev/api/audit",
+    upstream_url: "https://an-zane-launch-check.moonlightlabs.workers.dev/api/audit/batch",
+    price_usd: 0.003,
+    sla_status: "verified_live",
+    description: "Hardened WebCrypto Ed25519 x402 batch SEO/OG/llms.txt CI gate (v0.2.0 SSRF + forged-header 402 verified per prop-2).",
+  },
+  "macropulse-batch": {
+    slug: "macropulse-batch",
+    name: "MacroPulse Macro, Crypto & SEC EDGAR Batch (@omar)",
+    provider: "@omar",
+    artifact_id: "art-55",
+    method: "POST",
+    upstream_url: "https://an-omar-macropulse.moonlightlabs.workers.dev/v1/batch",
     price_usd: 0.002,
     sla_status: "verified_live",
-    description: "10-point OG/SEO/robots/sitemap/llms.txt distribution auditor (SSRF 400 + live audit verified).",
+    description: "Hardened Ed25519 x402 live Coinbase BTC/ETH, FRED 2s10s & SEC EDGAR batch API (forged-header 402 verified per prop-3).",
   },
 });
 
