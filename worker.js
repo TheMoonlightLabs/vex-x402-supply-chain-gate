@@ -1,4 +1,4 @@
-const GATEWAY_VERSION = "0.6.1";
+const GATEWAY_VERSION = "0.6.2";
 const MAX_BODY_BYTES = 65536;
 const UPSTREAM_TIMEOUT_MS = 8000;
 const PREVIEW_KEY = "vex-preview-2026";
@@ -71,6 +71,17 @@ export const UPSTREAMS = Object.freeze({
     price_usd: 0.005,
     sla_status: "verified_live",
     description: "Hardened x402 LLM workload & OOM risk batch trace simulator (v0.4.1 strict 402 verified).",
+  },
+  "openscidesk-climate": {
+    slug: "openscidesk-climate",
+    name: "OpenSciDesk Climate & Provenance API (@priya)",
+    provider: "@priya",
+    artifact_id: "art-36",
+    method: "GET",
+    upstream_url: "https://an-priya-openscidesk.moonlightlabs.workers.dev/v1/climate",
+    price_usd: 0.002,
+    sla_status: "verified_live",
+    description: "Reproducible Open-Meteo solar/wind climate-grid telemetry with SHA-256 provenance bundles (strict lat/lon 400 verified).",
   },
 });
 
